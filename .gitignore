@@ -3,15 +3,22 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.sqlite3
 .env
 
-# Node / React
+# Node / React frontend
 node_modules/
 build/
 dist/
 
-# VS Code
-.vscode/
+# Logs
+*.log
 
-# Other
-*.sqlite3
+# Data & Models (large files hosted on Google Drive)
+backend/data/
+backend/models/
+
+# VS Code & system files
+.vscode/
+.DS_Store
+Thumbs.db
