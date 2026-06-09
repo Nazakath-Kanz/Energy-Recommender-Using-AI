@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global futuristic styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: black;
+  color: #00d4ff; /* energy-blue */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Neon glow utility */
+.neon-glow {
+  text-shadow: 0 0 5px #00d4ff, 0 0 10px #00ff88, 0 0 20px #8a2be2;
+}

@@ -1,0 +1,2 @@
+SYNTHETIC -> Precision=0.133, Recall=0.333, F1=0.190
+REAL      -> Precision=0.333, Recall=0.067, F1=0.111

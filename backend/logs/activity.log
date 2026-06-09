@@ -1,0 +1,31 @@
+INFO:root:MovieLens ratings loaded: (32000204, 4), movies loaded: (87585, 3)
+INFO:root:Energy dataset loaded: (2075259, 10)
+INFO:root:Energy dataset cleaned and numeric conversion done.
+INFO:root:Energy dataset saved as energy_clean.csv
+INFO:root:Energy dataset loaded: (2075259, 10)
+INFO:root:Energy dataset cleaned and numeric conversion done.
+INFO:root:Energy dataset saved as energy_clean.csv
+INFO:root:Energy recommender model trained successfully.
+INFO:root:Energy dataset loaded: (2075259, 10)
+INFO:root:Energy dataset cleaned and numeric conversion done.
+INFO:root:Energy dataset saved as energy_clean.csv
+INFO:root:Energy recommender model trained successfully.
+INFO:root:Energy dataset loaded: (2075259, 10)
+INFO:root:Energy dataset cleaned and numeric conversion done.
+INFO:root:Energy dataset saved as energy_clean.csv
+INFO:root:Energy recommender model trained successfully.
+INFO:root:Energy dataset loaded: (2075259, 9)
+INFO:root:Energy dataset cleaned and numeric conversion done.
+INFO:root:Energy dataset saved as energy_clean.csv
+INFO:root:Energy recommender model trained successfully.
+INFO:root:Energy recommender model trained successfully.
+INFO:root:Dataset loaded: (2075259, 9)
+INFO:root:Model trained and saved.
+INFO:root:Dataset loaded: (2075259, 9)
+INFO:root:Model trained and saved.
+INFO:root:Dataset loaded: (2075259, 9)
+INFO:root:Model trained and saved.
+INFO:root:Energy dataset cleaned and numeric conversion done.
+INFO:root:Energy dataset cleaned, numeric conversion done, and user_id added.
+INFO:root:Model trained and saved.
+INFO:root:\u2705 Energy recommender initialized and ready.
