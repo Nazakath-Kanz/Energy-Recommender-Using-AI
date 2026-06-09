@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+
+# Node / React frontend
+node_modules/
+build/
+dist/
+frontend/.cache/
+
+# Logs
+*.log
+
+# Data & Models (large files hosted on Google Drive)
+backend/data/
+backend/models/
+
+# VS Code & system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+*.txt
+
+# Documents & presentations
+Documents/
+*.docx
+*.pptx
+
+# Frontend cache
+frontend/.cache/
+
