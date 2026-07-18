@@ -10,6 +10,10 @@ __pycache__/
 node_modules/
 build/
 dist/
+<<<<<<< HEAD
+=======
+frontend/.cache/
+>>>>>>> 126d4706b23cf1f480e20f45bc4bb6038d65cf61
 
 # Logs
 *.log
@@ -22,3 +26,23 @@ backend/models/
 .vscode/
 .DS_Store
 Thumbs.db
+<<<<<<< HEAD
+=======
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+*.txt
+
+# Documents & presentations
+Documents/
+*.docx
+*.pptx
+
+# Frontend cache
+frontend/.cache/
+
+>>>>>>> 126d4706b23cf1f480e20f45bc4bb6038d65cf61

@@ -51,3 +51,16 @@ These resources are required to run the recommender system locally.
 - Integration with IoT smart meters
 - Enhanced visualization dashboards
 
+<<<<<<< HEAD
+=======
+## 📦 Full Project Download
+
+For convenience, the entire project (backend, frontend, datasets, models, and configs)  
+is available as a single ZIP file on Google Drive:
+
+[Download Full Project](https://drive.google.com/file/d/1WPUYpjoeZDxSsrXWJmfgdobtiRc-ToPA/view?usp=sharing)
+
+👉 Use this if you want the ready-to-run setup without manually placing datasets and models.
+
+
+>>>>>>> 126d4706b23cf1f480e20f45bc4bb6038d65cf61
