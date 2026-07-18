@@ -4,6 +4,8 @@ import numpy as np
 RAW_PATH = "data/household_power_consumption.txt"
 CLEAN_PATH = "data/energy_clean.csv"
 
+LAG_SOURCE_COLS = ["Global_active_power", "Global_reactive_power", "Voltage", "Global_intensity"]
+
 def derive_labels(df):
     active_high = df["Global_active_power"].quantile(0.75)
     reactive_high = df["Global_reactive_power"].quantile(0.75)
@@ -23,6 +25,22 @@ def derive_labels(df):
         return "EFFICIENCY"
 
     df["label"] = df.apply(make_label, axis=1)
+    return df
+
+def add_lag_features(df):
+    """
+    Adds lagged and rolling-average features based on PAST readings only.
+    These are legitimate predictive signals (not leakage) because they reflect
+    what was known BEFORE the moment the label was assigned.
+    """
+    df = df.sort_values("datetime").reset_index(drop=True)
+
+    for col in LAG_SOURCE_COLS:
+        df[f"{col}_lag1"] = df[col].shift(1)
+        df[f"{col}_rolling_mean_10"] = df[col].shift(1).rolling(window=10).mean()
+
+    lag_cols = [f"{c}_lag1" for c in LAG_SOURCE_COLS]
+    df = df.dropna(subset=lag_cols).reset_index(drop=True)
     return df
 
 def preprocess_energy_data(input_path=RAW_PATH, output_path=CLEAN_PATH):
@@ -62,6 +80,7 @@ def preprocess_energy_data(input_path=RAW_PATH, output_path=CLEAN_PATH):
     df["user_id"] = df.index.astype(str)
 
     df = derive_labels(df)
+    df = add_lag_features(df)
 
     df.to_csv(output_path, sep=";", index=False)
     print(f"✅ Preprocessing done: cleaned dataset saved to {output_path}")

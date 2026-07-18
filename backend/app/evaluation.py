@@ -20,10 +20,16 @@ def derive_labels(df):
     return df
 
 def prepare(df, feature_cols=None):
+    LEAKY_COLS = [
+        "user_id", "label", "Date", "Time", "datetime",
+        "Global_active_power", "Global_reactive_power", "Voltage", "Global_intensity",
+        "Sub_metering_2", "Sub_metering_3",
+        "sub_total", "reactive_ratio", "voltage_deviation",
+    ]
     if feature_cols is None:
         feature_cols = [
             col for col in df.columns
-            if col not in ["user_id", "label", "Date", "Time", "datetime"]
+            if col not in LEAKY_COLS
         ]
 
     for col in feature_cols:

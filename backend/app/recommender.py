@@ -36,7 +36,13 @@ class EnergyClassifier:
         return self.pipeline.predict(X)
 
 def train_energy_model(df):
-    X = df.drop(columns=["Date", "Time", "datetime", "user_id", "label"], errors="ignore")
+    LEAKY_COLS = [
+        "Date", "Time", "datetime", "user_id", "label",
+        "Global_active_power", "Global_reactive_power", "Voltage", "Global_intensity",
+        "Sub_metering_2", "Sub_metering_3",
+        "sub_total", "reactive_ratio", "voltage_deviation",
+    ]
+    X = df.drop(columns=LEAKY_COLS, errors="ignore")
     y = df["label"].astype(str).values
     model = EnergyClassifier()
     model.fit(X, y)
